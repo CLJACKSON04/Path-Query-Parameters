@@ -8,8 +8,6 @@ from app.routers.books import router as books_router
 
 app = FastAPI(title="Library Search API", version="1.0.0")
 
-app = FastAPI(title="Library Search API")
-
 app.include_router(books_router, prefix="/books", tags=["books"])
 
 if __name__ == "__main__":

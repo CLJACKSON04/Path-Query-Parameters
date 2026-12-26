@@ -70,7 +70,7 @@ def get_books_by_author(author_id: int):
 
     author_name = AUTHORS.get(author_id)
     if author_name is None:
-        raise HTTPException(status_code=404, detail="Author {author_id} not found")
+        raise HTTPException(status_code=404, detail=f"Author {author_id} not found")
     return [b for b in BOOKS if b["author"] == author_name]
     
     
